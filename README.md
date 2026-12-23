@@ -74,4 +74,4 @@ Delete task:
 
 Drive Link:
 
-https://drive.google.com/drive/u/0/folders/1-rGIn1AO8fxPvQ8_StJ9c2mLxKAkTA9A
+https://drive.google.com/drive/folders/1-rGIn1AO8fxPvQ8_StJ9c2mLxKAkTA9A?usp=sharing
